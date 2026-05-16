@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# AI/Agent Planning artifacts
+.agent/
+.planning/
+.gemini/
+
+# OS files
+.DS_Store
+Thumbs.db
