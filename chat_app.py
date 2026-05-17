@@ -2,7 +2,7 @@ from flask import Flask, session, redirect, url_for, request, render_template_st
 from flask_socketio import SocketIO
 from functools import wraps
 
-# SecureCloud Messenger - Managed by MITS (Management & Information Technology Systems)
+# MITM Connect - Managed by MITS (Management & Information Technology Systems)
 # Purposefully insecure configuration for cybersecurity demonstrations.
 
 app = Flask(__name__)
@@ -118,7 +118,7 @@ DASHBOARD_HTML = '''
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Chat | MITM Connect</title>
-    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="/static/socket.io.min.js"></script>
     <style>
         ''' + BASE_CSS + '''
     </style>
@@ -211,7 +211,7 @@ DASHBOARD_HTML = '''
         });
 
         socket.on('connect', () => {
-            console.log('Connected to SecureCloud Gateway');
+            console.log('Connected to MITM Connect Gateway');
         });
     </script>
 </body>
@@ -261,7 +261,7 @@ if __name__ == '__main__':
     local_ip = socket.gethostbyname(hostname)
     
     print("\n" + "="*60)
-    print("SECURECLOUD MESSENGER IS LIVE")
+    print("MITM CONNECT IS LIVE")
     print(f"Local Access:   http://localhost:5000")
     print(f"Network Access: http://{local_ip}:5000 (Use this for Device 2)")
     print("="*60 + "\n")
